@@ -36,4 +36,5 @@ Deze opdracht is done als:
 - Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en <br> technieken hebt ingezet om het ontwerp te realiseren <br><br>
 <br>
 
+
 *Copyright © 2024. Tygo Wolven. All Rights Reserved.*
