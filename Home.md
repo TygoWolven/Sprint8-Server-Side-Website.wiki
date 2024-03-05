@@ -2,6 +2,9 @@
 
 Welkom in de wiki voor leertaak: _"server-side-rendering-data-flow-diagram"._
 
+In deze leertaak ga ik aan de slag voor: "De Hallen" in Amsterdam West.
+De design challenge is [hier](https://github.com/fdnd-agency/de-hallen) te vinden.
+
 ## Inhoudsopgave
 
 - [**Week 1**](https://github.com/TygoWolven/server-side-rendering-data-flow-diagram/wiki/Week-1)
