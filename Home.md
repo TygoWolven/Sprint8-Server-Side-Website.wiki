@@ -31,9 +31,9 @@ Deze opdracht is done als:
 - Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API <br><br>
 - Je website is online gepubliceerd <br><br>
 - Je hebt je proces bijgehouden in de Wiki <br><br>
-- Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren <br><br>
-- Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen <br><br>
-- Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en technieken hebt ingezet om het ontwerp te realiseren <br><br>
+- Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet <br> om te inventariseren wat er moet gebeuren <br><br>
+- Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet <br> die ervoor zorgen dat je precies weet wat je moet bouwen <br><br>
+- Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en <br> technieken hebt ingezet om het ontwerp te realiseren <br><br>
 <br>
 
 *Copyright © 2024. Tygo Wolven. All Rights Reserved.*
