@@ -28,13 +28,12 @@ De design challenge voor dit project is [hier](https://github.com/fdnd-agency/de
 
 Deze opdracht is done als:
 
- - Je hebt een website voor je squad ontworpen en gemaakt met Node en de WHOIS API
- - Je website is online gepubliceerd
- - Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je iteratieve werkwijze is gedocumenteerd in de Wiki
- - Je hebt comments in je Node-code waarmee de code is uitgelegd
- - Je hebt comments in de EJS bestanden waarmee een loop en/of andere code is uitgelegd
- - Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is en wat EJS doet
-
+- Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
+- Je website is online gepubliceerd
+- Je hebt je proces bijgehouden in de Wiki
+- Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren
+- Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen
+- Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en technieken hebt ingezet om het ontwerp te realiseren
 <br>
 
 *Copyright © 2024. Tygo Wolven. All Rights Reserved.*
