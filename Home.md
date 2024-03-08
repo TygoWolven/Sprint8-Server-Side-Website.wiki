@@ -1,6 +1,6 @@
 ## Inleiding
 
-Welkom in de wiki voor leertaak: _"server-side-rendering-data-flow-diagram"._
+Welkom in de wiki voor leertaak: _"server-side-rendering-website"._
 
 In deze leertaak ga ik aan de slag voor: "De Hallen". <br>
 De design challenge voor dit project is [hier](https://github.com/fdnd-agency/de-hallen) te vinden.
