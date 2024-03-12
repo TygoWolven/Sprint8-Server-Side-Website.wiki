@@ -26,7 +26,7 @@ Bij het bouwen van een onepage-website vind ik het noodzakelijk om hem op te del
 
 <img width="300" src="https://github.com/TygoWolven/Sprint8-Server-Side-Website/assets/144010858/7f304105-ca3e-4068-81bb-7e28b3a05536">
 
-Nu de 'sections' zijn voorbereid kan ik deze content gaan geven. Mij leek het wel interessant om te laten zien hoe ik de dynamische content van de intiatieven heb verwerkt. Ik heb hiervoor een 'forEach' loop aangemaakt, zodat alle initiatieven er op dezelfde manier komen te staan.
+Nu de 'sections' zijn voorbereid kan ik deze content gaan geven. Mij leek het wel interessant om te laten zien hoe ik de dynamische content van de intiatieven heb verwerkt. Ik heb hiervoor een 'forEach' loop aangemaakt, zodat alle initiatieven er op dezelfde manier komen te staan. Binnen deze loop zit een 'list-item' met daarin alle informatie over het initiatief. Deze haal ik uit de database. Bij sommige gegevens zie je dat ik een 'if-statement' gebruik, dit heb ik gedaan zodat als bepaalde data geen content bevat, dat er dan niks wordt laten zien.
 
 <img width="900" src="https://github.com/TygoWolven/Sprint8-Server-Side-Website/assets/144010858/1017ae21-b54f-4845-b615-fb4f70e10d4c">
 
