@@ -1,21 +1,22 @@
 ## Analyseren
 
+De start van het project, betekend vaak een kennismaking met de opdrachtgever. Dit hebben wij dan ook gedaan, we zijn moet onze groep samengekomen met de Hallen om een gesprek te voeren over hun bedrijf, en wat er wordt verwacht binnen de opdracht. We kregen 2 weken de tijd om een webpagina te maken waarin minimaal de volgende punten in te vinden moeten zijn:
+- Een pagina waarin alle buurtinitiatieven te zien zijn.
+- Een mogelijkheid om zelf een initiatief aan te maken.
+
+Nu we kort een idee hebben gekregen van wat er verwacht word, is het tijd om aan de slag te gaan. Hierbij heb ik de leertaak geforked en gecloned naar mijn eigen laptop. Hierbij heb ik de benodigde files toegevoegd om het project te kunnen beginnen. Denk hierbij aan het installeren van het NPM-pakket. Maar ook het maken van de mappen zoals de '/public' en de '/view'.
+
 ## Ontwerpen
 
-Hier heb ik een UML-diagram. Dit diagram laat de routes zien die ik kan gaan gebruiken <br> 
-voor het opzetten van mijn 'server.js'. Ook is hier te zien in welke pagina's ik mogelijk <br> 
-dynamische content uit de database wil gaan gebruiken.
+Nu kunnen we gaan ontwerpen. Mijn idee is om een onepage-website te gaan maken, met aftakkingen naar andere pagina's. De layout hiervan is deels te zien in het UML-diagram die ik hier heb gemaakt. Dit diagram laat ook de routes zien die ik kan gaan gebruiken voor het opzetten van mijn 'server.js'. Ook is hier te zien in welke pagina's ik mogelijk dynamische content uit de database wil gaan gebruiken.
 
 <img width="600" src="https://github.com/TygoWolven/Sprint8-Data-Flow-Diagram/assets/144010858/bb72946e-69f2-4fdc-b9f0-41217ccc0ed6">
 
-In mijn webpagina wil ik een scroll-animatie gaan verwerken. Dit ga ik doen door een soort <br> 
-poort te maken op de homepagina, waar je doorheen 'loopt' zodra je scrolt op de pagina. Op <br>
-deze manier kom je terecht bij de main-content van de pagina.
+In mijn webpagina lijkt het mij een vet idee om een scroll-animatie te gaan verwerken, mocht ik hier de tijd voor hebben. Dit wil ik dan maken in de vorm van een poort op de homepagina, waar je doorheen 'loopt' zodra je scrolt op de pagina. Op deze manier kom je terecht bij de main-content van de pagina. Maar nogmaals, dit zou extra zijn mocht ik tijd over hebben. 
 
 <img width="600" src="https://github.com/TygoWolven/Sprint8-Server-Side-Website/assets/144010858/93e92ead-f1d6-4237-9608-a94792df387b">
 
-We hadden samen met de groep een sitemap en wireflow gemaakt. Hier is de structuur te zien <br>
-die we willen nastreven voor dit project. 
+Tijdens de kennismaking hadden we samen met de groep een sitemap en een wireflow gemaakt. Hier is de structuur te zien die we willen nastreven voor dit project. Alleen ik heb deze dan aangepast omdat ik een onepage-website wil gaan maken.
 
 <img width="600" src="https://github.com/TygoWolven/Sprint8-Server-Side-Website/assets/144010858/bc46aa18-b020-4df1-8375-dc299ace464b">
 
