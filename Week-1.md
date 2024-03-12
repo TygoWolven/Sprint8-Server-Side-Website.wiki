@@ -22,9 +22,13 @@ Tijdens de kennismaking hadden we samen met de groep een sitemap en een wireflow
 
 ## Bouwen
 
-Bij het bouwen van een onepage-website vind ik het noodzakelijk om hem op te delen in verschillende secties voor elk onderwerp. Daarom ben ik gestart in de 'ejs' om deze secties op te zetten. In de 'CSS' kan ik deze 'sections' allemaal een styling geven waardoor deze netjes onder elkaar weergegeven worden. Dat heb ik gedaan op deze manier:
+Bij het bouwen van een onepage-website vind ik het noodzakelijk om hem op te delen in verschillende secties voor elk onderwerp. Daarom ben ik gestart in de 'ejs' om deze secties op te zetten. In de 'CSS' kan ik deze 'sections' allemaal een styling geven waardoor deze netjes onder elkaar weergegeven worden. In deze 'sections' wil ik alle content gaan verwerken. En doordat ik dus deze styling heb meegegeven staat alle content vrijwel direct op de juiste plek. Dat heb ik gedaan op deze manier:
 
 <img width="300" src="https://github.com/TygoWolven/Sprint8-Server-Side-Website/assets/144010858/7f304105-ca3e-4068-81bb-7e28b3a05536">
+
+Nu de 'sections' zijn voorbereid kan ik deze content gaan geven. Mij leek het wel interessant om te laten zien hoe ik de dynamische content van de intiatieven heb verwerkt. Ik heb hiervoor een 'forEach' loop aangemaakt, zodat alle initiatieven er op dezelfde manier komen te staan.
+
+<img width="300" src="https://github.com/TygoWolven/Sprint8-Server-Side-Website/assets/144010858/1017ae21-b54f-4845-b615-fb4f70e10d4c">
 
 ## Testen
 
