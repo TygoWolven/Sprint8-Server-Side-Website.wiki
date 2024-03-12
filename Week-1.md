@@ -24,7 +24,7 @@ Tijdens de kennismaking hadden we samen met de groep een sitemap en een wireflow
 
 Bij het bouwen van een onepage-website vind ik het noodzakelijk om hem op te delen in verschillende secties voor elk onderwerp. Daarom ben ik gestart in de 'ejs' om deze secties op te zetten. In de 'CSS' kan ik deze 'sections' allemaal een styling geven waardoor deze netjes onder elkaar weergegeven worden. Dat heb ik gedaan op deze manier:
 
-!<img width="300" src="https://github.com/TygoWolven/Sprint8-Server-Side-Website/assets/144010858/7f304105-ca3e-4068-81bb-7e28b3a05536">
+<img width="300" src="https://github.com/TygoWolven/Sprint8-Server-Side-Website/assets/144010858/7f304105-ca3e-4068-81bb-7e28b3a05536">
 
 ## Testen
 
