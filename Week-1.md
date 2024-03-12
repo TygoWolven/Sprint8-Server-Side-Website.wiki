@@ -39,4 +39,5 @@ Deze week heb ik geen speciale tests uitgevoerd. Ik ben tijdens het bouwen telke
 De code-review van deze week was niet erg nuttig. Ik had nog niet heel veel code, en de code wat ik had zag er allemaal goed uit. Hier was verder geen commentaar op.
 
 <br>
-*Copyright © 2024. Tygo Wolven. All Rights Reserved.*
+
+_Copyright © 2024. Tygo Wolven. All Rights Reserved._
