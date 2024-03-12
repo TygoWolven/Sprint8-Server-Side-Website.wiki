@@ -12,6 +12,8 @@ Deze week heb ik een Lighthouse-Test uitgevoerd om te bekijken hoe mijn pagina p
 
 Over het algemeen een goede eerste score! Alleen is de toegankelijkheid lager dan gehoopt. Er is dus nog werk aan de winkel...
 
+<img width="600" src="https://github.com/TygoWolven/Sprint8-Server-Side-Website/assets/144010858/c1b89ed3-4179-49d0-a5f6-13cb9448a0c1">
+
 
 ## Integreren
 
