@@ -32,6 +32,8 @@ Nu de 'sections' zijn voorbereid kan ik deze content gaan geven. Mij leek het we
 
 ## Testen
 
+Deze week heb ik geen speciale tests uitgevoerd. Ik ben tijdens het bouwen telkens wezen kijken of alles werkte naar behoren. Dit deed ik door regelmatig de server opnieuw op te starten als ik wat in de server.js had aangepast. Of door simpelweg de pagina te refreshen bij kleine aanpassingen.
+
 ### Code Review
 
 *Copyright © 2024. Tygo Wolven. All Rights Reserved.*
