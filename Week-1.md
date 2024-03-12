@@ -32,8 +32,6 @@ Nu de 'sections' zijn voorbereid kan ik deze content gaan geven. Mij leek het we
 
 ## Testen
 
-## Integreren
-
 ## Code Review
 
 *Copyright © 2024. Tygo Wolven. All Rights Reserved.*
