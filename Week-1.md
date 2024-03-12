@@ -22,7 +22,23 @@ Tijdens de kennismaking hadden we samen met de groep een sitemap en een wireflow
 
 ## Bouwen
 
-Bij het bouwen van een onepage-website vind ik het noodzakelijk om hem op te delen in verschillende secties voor elk onderwerp. Daarom ben ik gestart in de 'ejs' om deze secties op te zetten.
+Bij het bouwen van een onepage-website vind ik het noodzakelijk om hem op te delen in verschillende secties voor elk onderwerp. Daarom ben ik gestart in de 'ejs' om deze secties op te zetten. In de 'CSS' kan ik deze 'sections' allemaal een styling geven waardoor deze netjes onder elkaar weergegeven worden. Dat heb ik gedaan op deze manier:
+``HTML
+
+section {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+
+    display: flex;
+    overflow: hidden;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    background: var(--lightgrey);
+}
+
+``
 
 ## Testen
 
