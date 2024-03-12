@@ -12,8 +12,6 @@ De design challenge voor dit project is [hier](https://github.com/fdnd-agency/de
      - [Ontwerpen](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-1#ontwerpen)
      - [Bouwen](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-1#bouwen)
      - [Testen](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-1#testen)
-     - [Integreren](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-1#integreren)
-     - [Code Review](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-1#code-review)
 
 - [**Week 2**](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-2)
      - [Analyseren](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-2#analyseren)
