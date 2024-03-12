@@ -22,6 +22,8 @@ Tijdens de kennismaking hadden we samen met de groep een sitemap en een wireflow
 
 ## Bouwen
 
+Bij het bouwen van een onepage-website vind ik het noodzakelijk om hem op te delen in verschillende secties voor elk onderwerp. Daarom ben ik gestart in de 'ejs' om deze secties op te zetten.
+
 ## Testen
 
 ## Integreren
