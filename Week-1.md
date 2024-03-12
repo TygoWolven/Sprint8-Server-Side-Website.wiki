@@ -28,7 +28,7 @@ Bij het bouwen van een onepage-website vind ik het noodzakelijk om hem op te del
 
 Nu de 'sections' zijn voorbereid kan ik deze content gaan geven. Mij leek het wel interessant om te laten zien hoe ik de dynamische content van de intiatieven heb verwerkt. Ik heb hiervoor een 'forEach' loop aangemaakt, zodat alle initiatieven er op dezelfde manier komen te staan.
 
-<img width="300" src="https://github.com/TygoWolven/Sprint8-Server-Side-Website/assets/144010858/1017ae21-b54f-4845-b615-fb4f70e10d4c">
+<img width="600" src="https://github.com/TygoWolven/Sprint8-Server-Side-Website/assets/144010858/1017ae21-b54f-4845-b615-fb4f70e10d4c">
 
 ## Testen
 
