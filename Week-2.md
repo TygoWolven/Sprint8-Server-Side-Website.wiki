@@ -8,7 +8,7 @@ Ik heb besloten het idee met de scroll-animatie laten vallen. Dit leek mij te ve
 
 ## Bouwen
 
-Als achtergrond bij de homepagina zie je allemaal lijntjes. Deze heb ik gemaakt met een 'linear-gradient' in CSS. De gradient gaat van lichtgrijs naar donkergrijs, en door de achtergrond maar een breedte van 60 pixels te geven herhalen de lijnen zich over de hele pagina.
+Als achtergrond bij de homepagina zie je allemaal lijntjes. Deze heb ik gemaakt met een 'linear-gradient' in CSS. De gradient gaat van lichtgrijs naar donkergrijs, en door de achtergrond maar een breedte van 60 pixels te geven herhalen de lijnen zich over de hele achtergrond. Hier is ook de code te zien van deze gradient. Met daarbij ook het resultaat dat het geeft.
 
 ```
 .stripedBackground {
