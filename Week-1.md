@@ -24,12 +24,63 @@ Tijdens de kennismaking hadden we samen met de groep een sitemap en een wireflow
 
 Bij het bouwen van een onepage-website vind ik het noodzakelijk om hem op te delen in verschillende secties voor elk onderwerp. Daarom ben ik gestart in de 'ejs' om deze secties op te zetten. In de 'CSS' kan ik deze 'sections' allemaal een styling geven waardoor deze netjes onder elkaar weergegeven worden. In deze 'sections' wil ik alle content gaan verwerken. En doordat ik dus deze styling heb meegegeven staat alle content vrijwel direct op de juiste plek. Dat heb ik gedaan op deze manier:
 
-<img width="300" src="https://github.com/TygoWolven/Sprint8-Server-Side-Website/assets/144010858/7f304105-ca3e-4068-81bb-7e28b3a05536">
+```
+section {
+    width: 100%;
+    height: 100vh;
+    position: relative;
 
+    display: flex;
+    overflow: hidden;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    background: var(--lightgrey);
+}
+```
 Nu de 'sections' zijn voorbereid kan ik deze content gaan geven. Mij leek het wel interessant om te laten zien hoe ik de dynamische content van de intiatieven heb verwerkt. Ik heb hiervoor een 'forEach' loop aangemaakt, zodat alle initiatieven er op dezelfde manier komen te staan. Binnen deze loop zit een 'list-item' met daarin alle informatie over het initiatief. Deze haal ik uit de database. Bij sommige gegevens zie je dat ik een 'if-statement' gebruik, dit heb ik gedaan zodat als bepaalde data geen content bevat, dat er dan niks wordt laten zien.
 
-<img width="900" src="https://github.com/TygoWolven/Sprint8-Server-Side-Website/assets/144010858/1017ae21-b54f-4845-b615-fb4f70e10d4c">
+```
+    <h3 class="listTitle"><span class="extraThin">Dit is wat mensen</span> vragen</h3>
+    <ul class="activityList flexLayout">
+      <% hallenData.forEach(function(database) { %>
+        <% if (database.type == 'vraag' ) { %>
+          <li class="activityItem">
+            <% if (database.image) { %>
+              <img src="https://fdnd-agency.directus.app/assets/<%= database.image %>" alt="Afbeelding voor het initiatief">
+            <% } %>
 
+            <div class="description">
+              <a href="/initiatief/<%= database.id %>"><h3 class="capsLock"><%= database.title %></h3></a>
+
+              <% if (database.start_date) { %>
+                <p>
+                  <span><%= database.start_date %>
+                  <% if (database.end_date) { %>
+                    tot <%= database.end_date %></span>
+                  <% } %>
+                </p>
+              <% } %>
+              
+              <p><%- database.short_description %></p>
+            </div>
+
+            <a href="/initiatief/<%= database.id %>"><button class="Btn capsLock extraBold">Meer informatie</button></a>
+          </li>
+        <% } %>
+      <% }) %>
+      <% messages.forEach(message => { %>
+        <li class="activityPostedItem">
+          <div class="description">
+            <h3 class="capsLock"><%= message[0] %></h3>              
+            <p><%= message[1] %> tot <%= message[2] %></p>
+            <p><%= message[3] %></p>
+            <a href="/#contact"><button class="Btn capsLock extraBold">Contact</button></a>
+          </div>
+        </li>
+      <% }) %>
+    </ul>
+```
 ## Testen
 
 Deze week heb ik geen speciale tests uitgevoerd. Ik ben tijdens het bouwen telkens wezen kijken of alles werkte naar behoren. Dit deed ik door regelmatig de server opnieuw op te starten als ik wat in de server.js had aangepast. Of door simpelweg de pagina te refreshen bij kleine aanpassingen.
