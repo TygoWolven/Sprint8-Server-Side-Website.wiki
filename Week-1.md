@@ -40,7 +40,7 @@ section {
 ```
 Nu de 'sections' zijn voorbereid kan ik deze content gaan geven. Mij leek het wel interessant om te laten zien hoe ik de dynamische content van de intiatieven heb verwerkt. Ik heb hiervoor een 'forEach' loop aangemaakt, zodat alle initiatieven er op dezelfde manier komen te staan. Binnen deze loop zit een 'list-item' met daarin alle informatie over het initiatief. Deze haal ik uit de database. Bij sommige gegevens zie je dat ik een 'if-statement' gebruik, dit heb ik gedaan zodat als bepaalde data geen content bevat, dat er dan niks wordt laten zien.
 
-```
+```HTML
     <h3 class="listTitle"><span class="extraThin">Dit is wat mensen</span> vragen</h3>
     <ul class="activityList flexLayout">
       <% hallenData.forEach(function(database) { %>
