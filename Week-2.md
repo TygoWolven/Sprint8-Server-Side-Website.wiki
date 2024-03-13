@@ -1,8 +1,25 @@
 ## Analyseren
 
+Dit is de laatste week van het project. Het doel is om nu alles af te ronden voor de aflevering die wij donderdag hebben bij de Hallen. Ik wil een definitief design gaan maken en hierin alle content uit de database halen wat mogelijk is.
+
 ## Ontwerpen
 
+Ik heb besloten het idee met de scroll-animatie laten vallen. Dit leek mij te veel werk in een te korte tijd. In plaats hiervan wil ik alles gaan vormgeven aan de hand van box-shadows. Dit geeft een grappig 3D effect, en is consistent toe te passen over de gehele pagina.
+
 ## Bouwen
+
+Als achtergrond bij de homepagina zie je allemaal lijntjes. Deze heb ik gemaakt met een 'linear-gradient' in CSS. De gradient gaat van lichtgrijs naar donkergrijs, en door de achtergrond maar een breedte van 60 pixels te geven herhalen de lijnen zich over de hele pagina.
+
+```
+.stripedBackground {
+    background: linear-gradient( to right,
+    var(--lightgrey) 99%,
+    var(--grey) 99%
+    );
+    background-size: 60px;  
+}
+```
+<img width="600" src="https://github.com/TygoWolven/Sprint8-Server-Side-Website/assets/144010858/ffa3a2f3-ffb1-4056-8563-7bcc7ca70c46">
 
 ## Testen
 
