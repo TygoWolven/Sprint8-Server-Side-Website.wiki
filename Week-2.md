@@ -38,7 +38,7 @@ Om deze website voor iedereen zichtbaar te krijgen maak ik gebruik van Cyclic. H
 
 ## Sprint Review
 
-**Verkregen Feedback:**
-De pagina ziet er duidelijk uit. Mogelijk voor in de toekomst kun je iets meer doen met kleur. 
+###Verkregen Feedback:###
+De pagina ziet er overzichtelijk uit. De onderdelen die je hebt verwerkt staan in een logische volgorde op je website. Dingen die je mogelijk nog kunt toevoegen zijn dingen zoals een FAQ pagina, en een soort hintje dat je moet gaan scrollen op je website. Mogelijk voor in de toekomst kun je ook iets meer doen met kleur. 
 
 *Copyright © 2024. Tygo Wolven. All Rights Reserved.*
