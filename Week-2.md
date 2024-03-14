@@ -38,4 +38,7 @@ Om deze website voor iedereen zichtbaar te krijgen maak ik gebruik van Cyclic. H
 
 ## Sprint Review
 
+**Verkregen Feedback:**
+De pagina ziet er duidelijk uit. Mogelijk voor in de toekomst kun je iets meer doen met kleur. 
+
 *Copyright © 2024. Tygo Wolven. All Rights Reserved.*
