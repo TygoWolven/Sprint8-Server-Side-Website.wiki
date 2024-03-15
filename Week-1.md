@@ -6,6 +6,14 @@ De start van het project, betekend vaak een kennismaking met de opdrachtgever. D
 
 Nu we kort een idee hebben gekregen van wat er verwacht word, is het tijd om aan de slag te gaan. Hierbij heb ik de leertaak geforked en gecloned naar mijn eigen laptop. Hierbij heb ik de benodigde files toegevoegd om het project te kunnen beginnen. Denk hierbij aan het installeren van het NPM-pakket. Maar ook het maken van de mappen zoals de '/public' en de '/view'.
 
+### Debriefing
+
+Op 4 Maart begon Sprint 8. Daarbij kregen we een nieuwe opdracht met een nieuwe opdrachtgever. Ik heb gekozen voor de opdrachtgever "De Hallen". Om 11 uur hadden we een gesprek met de opdrachtgever, daarin werd nog een keer het idee achter de Hallen verteld, het doel, en de doelgroep. We hebben vragen kunnen stellen aan de opdrachtgever en zijn we samen met Cyd een sitemap + wireframe gaan maken. Daarbij kregen we ook wat input van de opdrachtgever.
+
+Het idee is omdat de de Hallen veel vraag en aanbod krijgt, gaan wij hiervoor een website maken met dynamische data uit een API waarin vraag en aanbod van initiatieven makkelijk samen komt en contact met elkaar kunnen opnemen, een soort vacature/marktplaats site als voorbeeld. Daarin is het design volledig aan ons en hoeven we ons niet te houden aan de huisstijl.
+
+Donderdag 14 maart hebben wij een afspraak om 10 uur bij hun op kantoor in de Hallen, hierbij leveren wij onze eerste versie op en is daarbij Sprint 8 ook voorbij.
+
 ## Ontwerpen
 
 Nu kunnen we gaan ontwerpen. Mijn idee is om een onepage-website te gaan maken, met aftakkingen naar andere pagina's. De layout hiervan is deels te zien in het UML-diagram die ik hier heb gemaakt. Dit diagram laat ook de routes zien die ik kan gaan gebruiken voor het opzetten van mijn 'server.js'. Ook is hier te zien in welke pagina's ik mogelijk dynamische content uit de database wil gaan gebruiken.
