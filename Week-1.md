@@ -6,7 +6,7 @@ De start van het project, betekend vaak een kennismaking met de opdrachtgever. D
 
 Nu we kort een idee hebben gekregen van wat er verwacht word, is het tijd om aan de slag te gaan. Hierbij heb ik de leertaak geforked en gecloned naar mijn eigen laptop. Hierbij heb ik de benodigde files toegevoegd om het project te kunnen beginnen. Denk hierbij aan het installeren van het NPM-pakket. Maar ook het maken van de mappen zoals de '/public' en de '/view'.
 
-### Debriefing
+### Briefing
 
 Op 4 Maart begon Sprint 8. Daarbij kregen we een nieuwe opdracht met een nieuwe opdrachtgever. Ik heb gekozen voor de opdrachtgever "De Hallen". Om 11 uur hadden we een gesprek met de opdrachtgever, daarin werd nog een keer het idee achter de Hallen verteld, het doel, en de doelgroep. We hebben vragen kunnen stellen aan de opdrachtgever en zijn we samen met Cyd een sitemap + wireframe gaan maken. Daarbij kregen we ook wat input van de opdrachtgever.
 
