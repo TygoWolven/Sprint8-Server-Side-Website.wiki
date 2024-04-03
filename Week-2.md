@@ -34,7 +34,7 @@ Over het algemeen een goede eerste score! Alleen is de toegankelijkheid lager da
 
 ## Integreren
 
-Om deze website voor iedereen zichtbaar te krijgen maak ik gebruik van Cyclic. Hierop maak ik gratis een server aan waar mijn website op kan runnen. De [link](https://gold-hatchling-hat.cyclic.app/) van de website is te vinden op de [overzichtspagina](https://github.com/TygoWolven/Sprint8-Server-Side-Website) van deze repository.
+Om deze website voor iedereen zichtbaar te krijgen maak ik gebruik van Cyclic. Hierop maak ik gratis een server aan waar mijn website op kan runnen. De [link]() van de website is te vinden op de [overzichtspagina](https://github.com/TygoWolven/Sprint8-Server-Side-Website) van deze repository.
 
 ## Sprint Review
 
